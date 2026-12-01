@@ -103,7 +103,7 @@ jobs:
         run: npm run lint
 
       - name: Build Production Site
-        run: npm run build
+        run: npm --ignore-scripts run build
         env:
           NODE_ENV: production
 
