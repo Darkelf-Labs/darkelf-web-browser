@@ -8,7 +8,7 @@ const cocoaRepository = "Darkelf-Labs/Darkelf-Cocoa-Browser";
 
 export function versionOf(tag) {
   return typeof tag === "string"
-    ? /^(?:v\.?)?(\d{1,8}\.\d{1,8}\.\d{1,8})$/.exec(tag)?.[1]
+    ? /^(?:v\.?)?(\d{1,8}\.\d{1,8}\.\d{1,8})$/i.exec(tag)?.[1]
     : undefined;
 }
 
