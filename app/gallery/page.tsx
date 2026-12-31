@@ -31,12 +31,12 @@ const screenshots = [
   {
     id: "cocoa",
     name: "Darkelf Cocoa",
-    technology: "Cocoa & WebKit • Native macOS",
+    technology: "WebKit • macOS",
     icon: "bi-apple",
     image: "/gallery/cocoa-homepage-v7.1.2.png",
     alt: "Darkelf Cocoa browser showing its homepage",
     description:
-      "The Cocoa homepage and native macOS browser interface, built with WebKit and PyObjC.",
+      "Earlier Cocoa homepage (7.1.2). The current Swift edition runs on Apple Silicon and Intel Macs.",
   },
 ] as const;
 

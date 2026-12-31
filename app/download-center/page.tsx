@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   title:
     "Darkelf Download Center — Privacy Browsers for macOS, Linux & Windows",
   description:
-    "Get Darkelf Shadow, the flagship cross-platform privacy browser for macOS, Windows and Linux, or Darkelf Cocoa, the lightweight native macOS WebKit browser available through PyPI.",
+    "Get Darkelf Shadow, the flagship cross-platform privacy browser for macOS, Windows and Linux, or Darkelf Cocoa, the lightweight native macOS WebKit browser available via Homebrew or a universal DMG.",
   keywords: [
     "Darkelf browser",
     "Darkelf download",
     "Darkelf Shadow download",
-    "Darkelf Cocoa PyPI",
-    "Darkelf Cocoa pip install",
+    "Darkelf Cocoa Homebrew",
+    "Darkelf Cocoa universal DMG",
     "macOS privacy browser",
     "Linux privacy browser",
     "Windows privacy browser",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     "open source privacy browser",
     "anti-fingerprinting browser",
     "non-persistent browser",
-    "PyPI privacy browser",
+    "Homebrew privacy browser",
   ],
   alternates: {
     canonical: "/download-center",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Darkelf Download Center — Shadow & Cocoa",
     description:
-      "Darkelf Shadow is the flagship cross-platform privacy browser for macOS, Windows and Linux. Darkelf Cocoa is the lightweight native macOS WebKit browser distributed through PyPI.",
+      "Darkelf Shadow is the flagship cross-platform privacy browser for macOS, Windows and Linux. Darkelf Cocoa is the lightweight native macOS WebKit browser distributed via Homebrew or a universal DMG.",
     url: "https://darkelfbrowser.com/download-center",
     type: "website",
   },
@@ -66,8 +66,7 @@ export default function DownloadCenterPage() {
           <p>
             Choose Darkelf Shadow for the flagship Darkelf browsing
             experience across macOS, Windows and Linux, or Darkelf Cocoa
-            for a lightweight native macOS browser built with Cocoa,
-            WebKit and PyObjC.
+            for a lightweight native macOS browser built with SwiftUI, AppKit and WebKit.
           </p>
         </section>
 

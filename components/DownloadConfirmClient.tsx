@@ -30,7 +30,7 @@ export function DownloadConfirmClient({
 
   const meta = PRODUCT_META[release.product];
 
-  const isPyPI = artifact.fileType === "pypi";
+  const isPyPI = release.product === "shadow" && artifact.fileType === "pypi";
 
   // Normalize optional size to a definite number.
   const sizeBytes = artifact.sizeBytes ?? 0;
@@ -127,11 +127,7 @@ export function DownloadConfirmClient({
               <dd>
                 <code className="mono">
                   {artifact.installCommand ??
-                    `pip install ${
-                      release.product === "shadow"
-                        ? "darkelf-shadow"
-                        : "darkelf-cocoa"
-                    }`}
+                    "pip install darkelf-shadow"}
                 </code>
               </dd>
             </div>

@@ -31,7 +31,7 @@ export const PRODUCT_META = {
     displayName: "Darkelf Cocoa",
     tagline: "Native macOS Privacy Browser",
     shortDescription:
-      "Native macOS browser built with Cocoa, WebKit, and PyObjC. Designed for ephemeral browsing, privacy by default, first-party isolation, tracker blocking, and hardened WebKit security.",
+      "Native macOS browser built with SwiftUI, AppKit and WebKit. Designed for ephemeral browsing, privacy by default, first-party isolation, tracker blocking, and hardened WebKit security.",
     color: "var(--accent)",
     colorRgb: "54,255,154",
   },

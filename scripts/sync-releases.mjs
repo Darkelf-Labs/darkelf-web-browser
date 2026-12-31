@@ -209,7 +209,7 @@ export function buildCocoaRelease(input) {
   const release = selectStableRelease(input, "Cocoa");
   const version = versionOf(release.tag_name);
 
-  const filename = `Darkelf-Cocoa-${version}.dmg`;
+  const filename = `Darkelf-Cocoa-${version}-macOS-universal.dmg`;
   const dmg = findDmg(release, filename);
 
   const urls = releaseUrls(
@@ -237,7 +237,7 @@ export function buildCocoaRelease(input) {
     artifacts: [
       {
         platform: "macos",
-        arch: "any",
+        arch: "universal",
         fileType: "dmg",
         url: urls.downloadUrl,
         sizeBytes: dmg.size,

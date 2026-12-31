@@ -75,21 +75,7 @@ const shadowRelease: Release = {
   ),
 };
 
-const cocoaRelease: Release = {
-  ...cocoaGenerated,
-
-  highlights: [
-    "Improved privacy and fingerprinting protections",
-    "Improved website and verification compatibility",
-    "Refined WebKit content filtering and tracker resistance",
-    "Improved native macOS accent and interface behavior",
-  ],
-
-  artifacts: cocoaGenerated.artifacts.map(
-    ({ sha256: _sha256, ...artifact }) =>
-      artifact
-  ),
-};
+const cocoaRelease: Release = cocoaGenerated;
 
 export const releases: Release[] = [
   shadowRelease,

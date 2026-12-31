@@ -7,7 +7,7 @@ import { ReleasesFilterClient } from "@/components/ReleasesFilterClient";
 export const metadata: Metadata = {
   title: "Darkelf Browser Releases — Shadow & Cocoa",
   description:
-    "Browse Darkelf Shadow and Darkelf Cocoa releases. Darkelf Shadow is the flagship cross-platform privacy browser for macOS, Windows, and Linux. Darkelf Cocoa is the lightweight native macOS browser available through PyPI.",
+    "Browse Darkelf Shadow and Darkelf Cocoa releases. Darkelf Shadow is the flagship cross-platform privacy browser for macOS, Windows, and Linux. Darkelf Cocoa is the lightweight native macOS browser available via Homebrew or a universal DMG.",
   keywords: [
     "Darkelf releases",
     "Darkelf Shadow releases",
@@ -19,8 +19,8 @@ export const metadata: Metadata = {
     "macOS privacy browser",
     "Linux privacy browser",
     "Windows privacy browser",
-    "PyPI browser",
-    "pip install browser",
+    "Homebrew browser",
+    "macOS universal DMG",
     "stable browser release",
     "open source browser releases",
   ],
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Darkelf Browser Releases — Shadow & Cocoa",
     description:
-      "Browse releases for Darkelf Shadow, the flagship cross-platform privacy browser, and Darkelf Cocoa, the lightweight native macOS browser available through PyPI.",
+      "Browse releases for Darkelf Shadow, the flagship cross-platform privacy browser, and Darkelf Cocoa, the lightweight native macOS browser available via Homebrew or a universal DMG.",
     url: "https://darkelfbrowser.com/releases",
     type: "website",
   },
@@ -61,8 +61,8 @@ export default function ReleasesPage() {
               <p className="darkelf-releases-intro">
                 Darkelf Shadow is the flagship Darkelf privacy browser for
                 macOS, Windows, and Linux. Darkelf Cocoa is the lightweight
-                native macOS browser built with Cocoa, WebKit, and PyObjC and
-                distributed through PyPI.
+                native macOS browser built with SwiftUI, AppKit and WebKit and
+                distributed via Homebrew or a universal DMG.
               </p>
 
               <p className="darkelf-releases-sub">

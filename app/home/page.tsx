@@ -149,15 +149,14 @@ export default function HomePage() {
               </div>
 
               <p>
-                A lightweight native macOS privacy browser built with Cocoa,
-                WebKit, and PyObjC. Cocoa provides a streamlined alternative
-                for users who prefer Apple&apos;s native browser technology.
+                A native Swift browser for Apple Silicon and Intel Macs running macOS 14 or later.
+                Install with Homebrew or download the universal DMG.
               </p>
 
               <div className="darkelf-product__tags" aria-label="Cocoa features">
                 <span>WebKit</span>
                 <span>Native macOS</span>
-                <span>Lightweight</span>
+                <span>SwiftUI</span>
               </div>
 
               <Link

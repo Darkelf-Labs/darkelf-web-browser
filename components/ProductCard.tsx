@@ -32,7 +32,7 @@ export function ProductCard({
   const repo = REPO_CONFIG[productId];
 
   /*
-   * Cocoa is a native macOS browser distributed through PyPI.
+   * Cocoa is a native macOS browser distributed via Homebrew and DMG.
    *
    * Shadow is cross-platform through PyPI, with a signed macOS
    * DMG also available as a direct download.
@@ -84,15 +84,15 @@ export function ProductCard({
         artifact.fileType === "dmg"
     );
 
-  const pipCommand =
+  const installCommand =
     productId === "shadow"
       ? "pip install darkelf-shadow"
-      : "pip install darkelf-cocoa";
+      : "brew install --cask darkelf-labs/tap/darkelf-cocoa";
 
-  const pipPlatformLabel =
+  const installPlatformLabel =
     productId === "shadow"
       ? "macOS • Windows • Linux"
-      : "macOS";
+      : "macOS 14+";
 
   return (
     <article
@@ -194,7 +194,7 @@ export function ProductCard({
           role="group"
           aria-label={`${meta.displayName} installation and download options`}
         >
-          {/* PyPI */}
+          {/* Terminal installation */}
           <div className="dc-install-option">
             <div className="dc-install-option__label">
               <i
@@ -203,17 +203,17 @@ export function ProductCard({
               />
 
               <span>
-                Install with PyPI
+                Install with {productId === "cocoa" ? "Homebrew" : "PyPI"}
               </span>
             </div>
 
             <div className="dc-install-option__command-row">
-              <code className="mono dc-install-option__command">
-                {pipCommand}
+              <code className="mono dc-install-option__command" style={{ flexShrink: 1, whiteSpace: "pre-wrap", overflowWrap: "anywhere" }}>
+                {installCommand}
               </code>
 
               <span className="dc-install-option__platform">
-                {pipPlatformLabel}
+                {installPlatformLabel}
               </span>
             </div>
           </div>
@@ -237,7 +237,7 @@ export function ProductCard({
               />
 
               <span>
-                Download macOS DMG
+                {productId === "cocoa" ? "Download universal DMG" : "Download macOS DMG"}
 
               </span>
             </a>

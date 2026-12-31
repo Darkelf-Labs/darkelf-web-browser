@@ -18,9 +18,7 @@ interface ReleasesFilterClientProps {
 /**
  * Determine whether a release supports a selected platform.
  *
- * Darkelf Cocoa is a native macOS browser distributed through PyPI,
- * so it does not require a downloadable DMG artifact in the release
- * history in order to be considered a macOS release.
+ * Darkelf Cocoa supports macOS on Apple Silicon and Intel.
  *
  * Darkelf Shadow uses its artifact metadata for platform matching.
  */
