@@ -33,10 +33,10 @@ const screenshots = [
     name: "Darkelf Cocoa",
     technology: "WebKit • macOS",
     icon: "bi-apple",
-    image: "/gallery/cocoa-homepage-v7.1.2.png",
+    image: "/gallery/cocoa-homepage.webp",
     alt: "Darkelf Cocoa browser showing its homepage",
     description:
-      "Earlier Cocoa homepage (7.1.2). The current Swift edition runs on Apple Silicon Macs.",
+      "The Cocoa start page on Apple Silicon, with the site protection shield in the toolbar.",
   },
 ] as const;
 
@@ -116,7 +116,7 @@ export default function GalleryPage() {
                 </figure>
 
                 <Link
-                  href="/download-center"
+                  href={`/download-center#${screenshot.id}`}
                   className={`btn darkelf-product__button darkelf-product__button--${screenshot.id}`}
                 >
                   <i className="bi bi-download" aria-hidden="true" />

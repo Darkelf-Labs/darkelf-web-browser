@@ -96,6 +96,7 @@ export function ProductCard({
 
   return (
     <article
+      id={productId}
       className={`dc-product-card${
         isSupported
           ? " dc-product-card--supported"
@@ -300,4 +301,3 @@ export function ProductCard({
     </article>
   );
 }
-

@@ -2694,3 +2694,4 @@ header{
     transition: none;
   }
 }
+.dc-product-card:target {scroll-margin-top:110px;outline:2px solid currentColor;outline-offset:3px}
