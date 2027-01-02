@@ -209,7 +209,18 @@ export function buildCocoaRelease(input) {
   const release = selectStableRelease(input, "Cocoa");
   const version = versionOf(release.tag_name);
 
-  const filename = `Darkelf-Cocoa-${version}-macOS-universal.dmg`;
+  const prefix = `Darkelf-Cocoa-${version}-macOS-`;
+  const arch = ["universal", "arm64"].find((candidate) =>
+    release.assets?.some((asset) =>
+      asset.name === `${prefix}${candidate}.dmg` &&
+      asset.state === "uploaded" &&
+      Number.isSafeInteger(asset.size) && asset.size > 0
+    )
+  );
+  if (!arch) {
+    throw new Error(`Cocoa ${version} needs an uploaded universal or arm64 DMG.`);
+  }
+  const filename = `${prefix}${arch}.dmg`;
   const dmg = findDmg(release, filename);
 
   const urls = releaseUrls(
@@ -237,7 +248,7 @@ export function buildCocoaRelease(input) {
     artifacts: [
       {
         platform: "macos",
-        arch: "universal",
+        arch,
         fileType: "dmg",
         url: urls.downloadUrl,
         sizeBytes: dmg.size,

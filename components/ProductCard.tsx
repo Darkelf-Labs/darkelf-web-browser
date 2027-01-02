@@ -237,7 +237,8 @@ export function ProductCard({
               />
 
               <span>
-                {productId === "cocoa" ? "Download universal DMG" : "Download macOS DMG"}
+                {macDmg.arch === "universal" ? "Download universal DMG" :
+                  macDmg.arch === "arm64" ? "Download Apple Silicon DMG" : "Download macOS DMG"}
 
               </span>
             </a>

@@ -7,7 +7,7 @@ import { ReleasesFilterClient } from "@/components/ReleasesFilterClient";
 export const metadata: Metadata = {
   title: "Darkelf Browser Releases — Shadow & Cocoa",
   description:
-    "Browse Darkelf Shadow and Darkelf Cocoa releases. Darkelf Shadow is the flagship cross-platform privacy browser for macOS, Windows, and Linux. Darkelf Cocoa is the lightweight native macOS browser available via Homebrew or a universal DMG.",
+    "Browse Darkelf Shadow and Darkelf Cocoa releases. Darkelf Shadow is the flagship cross-platform privacy browser for macOS, Windows, and Linux. Darkelf Cocoa is the lightweight native macOS browser available via Homebrew or a macOS DMG.",
   keywords: [
     "Darkelf releases",
     "Darkelf Shadow releases",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     "Linux privacy browser",
     "Windows privacy browser",
     "Homebrew browser",
-    "macOS universal DMG",
+    "macOS DMG",
     "stable browser release",
     "open source browser releases",
   ],
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Darkelf Browser Releases — Shadow & Cocoa",
     description:
-      "Browse releases for Darkelf Shadow, the flagship cross-platform privacy browser, and Darkelf Cocoa, the lightweight native macOS browser available via Homebrew or a universal DMG.",
+      "Browse releases for Darkelf Shadow, the flagship cross-platform privacy browser, and Darkelf Cocoa, the lightweight native macOS browser available via Homebrew or a macOS DMG.",
     url: "https://darkelfbrowser.com/releases",
     type: "website",
   },
@@ -62,7 +62,7 @@ export default function ReleasesPage() {
                 Darkelf Shadow is the flagship Darkelf privacy browser for
                 macOS, Windows, and Linux. Darkelf Cocoa is the lightweight
                 native macOS browser built with SwiftUI, AppKit and WebKit and
-                distributed via Homebrew or a universal DMG.
+                distributed via Homebrew or a macOS DMG.
               </p>
 
               <p className="darkelf-releases-sub">

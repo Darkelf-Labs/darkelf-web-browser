@@ -94,6 +94,9 @@ jobs:
         run: npm audit --audit-level=high
         continue-on-error: true
 
+      - name: Verify Cocoa installer selection
+        run: node --test scripts/cocoa-release.test.mjs
+
       - name: Sync published releases
         run: node scripts/sync-releases.mjs
         env:
