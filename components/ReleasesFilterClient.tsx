@@ -18,7 +18,7 @@ interface ReleasesFilterClientProps {
 /**
  * Determine whether a release supports a selected platform.
  *
- * Darkelf Cocoa supports macOS on Apple Silicon and Intel.
+ * Darkelf Cocoa supports macOS on Apple Silicon.
  *
  * Darkelf Shadow uses its artifact metadata for platform matching.
  */

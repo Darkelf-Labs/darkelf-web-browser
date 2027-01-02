@@ -156,7 +156,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           name: 'Darkelf Cocoa',
           applicationCategory: 'BrowserApplication',
           operatingSystem: 'macOS 14 or later',
-          description: 'Native Swift browser for Apple Silicon and Intel Macs. Install via Homebrew or download the universal DMG.',
+          description: 'Native Swift browser for Apple Silicon Macs. Install via Homebrew or download the macOS DMG.',
           url: `${siteUrl}/`,
           downloadUrl: cocoaRelease?.artifacts.find((asset) => asset.fileType === 'dmg')?.url,
           softwareVersion: cocoaRelease?.version,

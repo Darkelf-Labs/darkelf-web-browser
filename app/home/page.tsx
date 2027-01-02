@@ -149,8 +149,8 @@ export default function HomePage() {
               </div>
 
               <p>
-                A native Swift browser for Apple Silicon and Intel Macs running macOS 14 or later.
-                Install with Homebrew or download the universal DMG.
+                A native Swift browser for Apple Silicon Macs running macOS 14 or later.
+                Install with Homebrew or download the macOS DMG.
               </p>
 
               <div className="darkelf-product__tags" aria-label="Cocoa features">

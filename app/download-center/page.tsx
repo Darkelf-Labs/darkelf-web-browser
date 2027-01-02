@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   title:
     "Darkelf Download Center — Privacy Browsers for macOS, Linux & Windows",
   description:
-    "Get Darkelf Shadow, the flagship cross-platform privacy browser for macOS, Windows and Linux, or Darkelf Cocoa, the lightweight native macOS WebKit browser available via Homebrew or a universal DMG.",
+    "Get Darkelf Shadow, the flagship cross-platform privacy browser for macOS, Windows and Linux, or Darkelf Cocoa, the lightweight native macOS WebKit browser available via Homebrew or a macOS DMG.",
   keywords: [
     "Darkelf browser",
     "Darkelf download",
     "Darkelf Shadow download",
     "Darkelf Cocoa Homebrew",
-    "Darkelf Cocoa universal DMG",
+    "Darkelf Cocoa macOS DMG",
     "macOS privacy browser",
     "Linux privacy browser",
     "Windows privacy browser",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Darkelf Download Center — Shadow & Cocoa",
     description:
-      "Darkelf Shadow is the flagship cross-platform privacy browser for macOS, Windows and Linux. Darkelf Cocoa is the lightweight native macOS WebKit browser distributed via Homebrew or a universal DMG.",
+      "Darkelf Shadow is the flagship cross-platform privacy browser for macOS, Windows and Linux. Darkelf Cocoa is the lightweight native macOS WebKit browser distributed via Homebrew or a macOS DMG.",
     url: "https://darkelfbrowser.com/download-center",
     type: "website",
   },
